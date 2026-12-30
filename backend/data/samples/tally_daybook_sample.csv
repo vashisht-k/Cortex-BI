@@ -1,0 +1,21 @@
+Voucher_No,Date,Voucher_Type,Party_Ledger_Name,Item_Description,Quantity,Unit_Rate,Debit_Amount,Credit_Amount,GST_Rate,GST_Amount,Net_Total,Status
+VCH-2024-001,2024-03-01,Sales,Apex Infotech Pvt Ltd,ERP Software License,2,25000.00,0,50000.00,18%,9000.00,59000.00,Paid
+VCH-2024-002,2024-03-01,Payment,Reliance Jio Infocomm,Office Lease Line Internet,1,8500.00,8500.00,0,18%,1530.00,10030.00,Cleared
+VCH-2024-003,2024-03-02,Sales,Shree Ganesh Traders,Barcode Scanners,5,4200.00,0,21000.00,18%,3780.00,24780.00,Paid
+VCH-2024-004,2024-03-03,Purchase,HCL Technologies,Desktop Workstations,3,48000.00,144000.00,0,18%,25920.00,169920.00,Pending
+VCH-2024-005,2024-03-04,Sales,Sai Medical Agencies,Thermal Receipt Printers,4,6500.00,0,26000.00,18%,4680.00,30680.00,Paid
+VCH-2024-006,2024-03-05,Receipt,Apex Infotech Pvt Ltd,Payment Received - NEFT,0,0.00,59000.00,0,0%,0.00,59000.00,Cleared
+VCH-2024-007,2024-03-06,Sales,Kalyan Enterprises,Networking Switch 16-Port,2,12500.00,0,25000.00,18%,4500.00,29500.00,Overdue
+VCH-2024-008,2024-03-08,Payment,Tata Power Electricity,Utility Monthly Power Bill,1,14200.00,14200.00,0,0%,0.00,14200.00,Cleared
+VCH-2024-009,2024-03-10,Sales,Mahavir Hardware,CCTV Security Cameras,8,3200.00,0,25600.00,18%,4608.00,30208.00,Paid
+VCH-2024-010,2024-03-12,Journal,Depreciation Account,Computer Equipment Deprec,0,0.00,6500.00,0,0%,0.00,6500.00,Posted
+VCH-2024-011,2024-03-14,Sales,Omkar Logistics,GPS Fleet Trackers,6,5400.00,0,32400.00,18%,5832.00,38232.00,Paid
+VCH-2024-012,2024-03-15,Purchase,Ingram Micro India,SSD Drives 1TB Bulk,20,5500.00,110000.00,0,18%,19800.00,129800.00,Paid
+VCH-2024-013,2024-03-17,Sales,Thane Auto Spares,Billing POS Terminal,1,38000.00,0,38000.00,18%,6840.00,44840.00,Paid
+VCH-2024-014,2024-03-19,Payment,Office Space Rental,Dombivli Office Lease,1,35000.00,35000.00,0,0%,0.00,35000.00,Cleared
+VCH-2024-015,2024-03-22,Sales,Navi Mumbai Textiles,Inventory Barcode Readers,3,4800.00,0,14400.00,18%,2592.00,16992.00,Pending
+VCH-2024-016,2024-03-24,Receipt,Sai Medical Agencies,Cheque Clearing,0,0.00,30680.00,0,0%,0.00,30680.00,Cleared
+VCH-2024-017,2024-03-26,Sales,Royal Pharma Distributors,Server UPS 3KVA,2,28000.00,0,56000.00,18%,10080.00,66080.00,Paid
+VCH-2024-018,2024-03-28,Sales,Mehta Stationery Mart,Label Roll 50 Pack,10,1200.00,0,12000.00,18%,2160.00,14160.00,Paid
+VCH-2024-019,2024-03-29,Payment,Staff Salary Processing,March Payroll Batch,1,185000.00,185000.00,0,0%,0.00,185000.00,Cleared
+VCH-2024-020,2024-03-31,Sales,Apex Infotech Pvt Ltd,Annual Maintenance AMC,1,45000.00,0,45000.00,18%,8100.00,53100.00,Paid

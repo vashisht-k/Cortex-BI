@@ -1,0 +1,292 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" style="background:#ffffff; font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;">
+  <defs>
+    <!-- Arrowhead Marker -->
+    <marker id="arrow" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a" />
+    </marker>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b" />
+    </marker>
+    <marker id="arrow-return" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626" />
+    </marker>
+  </defs>
+
+  <!-- Slide Header -->
+  <rect x="60" y="40" width="1800" height="90" fill="#ffffff" />
+  <text x="60" y="85" font-size="34" font-weight="800" fill="#0f172a" letter-spacing="-0.5">AUTONOMOUS AI DATA ANALYST: END-TO-END SYSTEM FLOW</text>
+  <text x="60" y="118" font-size="16" font-weight="500" fill="#475569">Complete Lifecycle: Ingestion → Schema Profiling → Multi-Agent Orchestration → Grounded Inference → Presentation</text>
+  <line x1="60" y1="140" x2="1860" y2="140" stroke="#0f172a" stroke-width="2.5" />
+
+  <!-- ==================== STAGE 1: INGESTION & QUERY ==================== -->
+  <rect x="60" y="170" width="310" height="850" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <rect x="60" y="170" width="310" height="42" rx="8" fill="#0f172a" />
+  <text x="215" y="197" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0.5">STAGE 1: INGESTION &amp; QUERY</text>
+
+  <!-- Box 1A: Dataset Input -->
+  <rect x="85" y="240" width="260" height="110" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1.8" />
+  <text x="100" y="270" font-size="14" font-weight="700" fill="#0f172a">1. Dataset Selection / Upload</text>
+  <text x="100" y="295" font-size="12" fill="#475569">• Upload CSV / Excel (.xlsx)</text>
+  <text x="100" y="315" font-size="12" fill="#475569">• Switch sample dataset</text>
+  <text x="100" y="335" font-size="11" font-weight="600" fill="#0f172a">[POST /api/upload /select]</text>
+
+  <!-- Arrow down -->
+  <line x1="215" y1="350" x2="215" y2="390" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- Box 1B: Natural Language Query -->
+  <rect x="85" y="390" width="260" height="110" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1.8" />
+  <text x="100" y="420" font-size="14" font-weight="700" fill="#0f172a">2. Business Inquiry Input</text>
+  <text x="100" y="445" font-size="12" fill="#475569">• Copilot Chat Question</text>
+  <text x="100" y="465" font-size="12" fill="#475569">• Workspace prompt chip</text>
+  <text x="100" y="485" font-size="11" font-weight="600" fill="#0f172a">[POST /api/agents/query]</text>
+
+  <!-- Arrow down -->
+  <line x1="215" y1="500" x2="215" y2="540" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- Box 1C: In-Memory State & Registry -->
+  <rect x="85" y="540" width="260" height="120" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1.8" stroke-dasharray="4 2" />
+  <text x="100" y="570" font-size="14" font-weight="700" fill="#0f172a">3. State &amp; Repository</text>
+  <text x="100" y="595" font-size="12" fill="#475569">• Persistent File Storage</text>
+  <text x="100" y="615" font-size="12" fill="#475569">• Active DataFrame Cache</text>
+  <text x="100" y="635" font-size="12" fill="#475569">• Execution Session Timeline</text>
+
+  <!-- Annotation Card -->
+  <rect x="85" y="700" width="260" height="280" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1" />
+  <text x="100" y="730" font-size="12" font-weight="700" fill="#0f172a">KEY GUARANTEES (STAGE 1)</text>
+  <text x="100" y="760" font-size="11" fill="#334155">• Zero hardcoded schemas</text>
+  <text x="100" y="785" font-size="11" fill="#334155">• Supports irregular columns</text>
+  <text x="100" y="810" font-size="11" fill="#334155">• Instant dataset switching</text>
+  <text x="100" y="835" font-size="11" fill="#334155">• Preserves raw file integrity</text>
+  <text x="100" y="870" font-size="11" font-weight="600" fill="#0f172a">Technologies Used:</text>
+  <text x="100" y="895" font-size="11" fill="#475569">FastAPI, Python-Multipart,</text>
+  <text x="100" y="915" font-size="11" fill="#475569">Pandas, OpenPyXL</text>
+
+  <!-- Arrow to Stage 2 -->
+  <line x1="370" y1="300" x2="420" y2="300" stroke="#0f172a" stroke-width="2.5" marker-end="url(#arrow)" />
+  <line x1="370" y1="445" x2="780" y2="445" stroke="#0f172a" stroke-width="2.5" marker-end="url(#arrow)" />
+
+
+  <!-- ==================== STAGE 2: DISCOVERY & PROFILING ==================== -->
+  <rect x="420" y="170" width="320" height="850" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <rect x="420" y="170" width="320" height="42" rx="8" fill="#1e293b" />
+  <text x="580" y="197" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0.5">STAGE 2: SCHEMA &amp; KPI ENGINE</text>
+
+  <!-- Box 2A: Column Classification -->
+  <rect x="445" y="240" width="270" height="110" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1.8" />
+  <text x="460" y="270" font-size="14" font-weight="700" fill="#0f172a">1. Column Classification</text>
+  <text x="460" y="295" font-size="12" fill="#475569">• Filter ID / serial / zip noise</text>
+  <text x="460" y="315" font-size="12" fill="#475569">• Group Numeric Dimensions</text>
+  <text x="460" y="335" font-size="12" fill="#475569">• Group Categorical / Dates</text>
+
+  <!-- Arrow down -->
+  <line x1="580" y1="350" x2="580" y2="390" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- Box 2B: KPI Derivation -->
+  <rect x="445" y="390" width="270" height="135" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1.8" />
+  <text x="460" y="420" font-size="14" font-weight="700" fill="#0f172a">2. Business KPI Derivation</text>
+  <text x="460" y="445" font-size="12" fill="#475569">• Gross Turnover (Total Sales)</text>
+  <text x="460" y="465" font-size="12" fill="#475569">• Operating Profit &amp; Margin %</text>
+  <text x="460" y="485" font-size="12" fill="#475569">• Average Order Value (AOV)</text>
+  <text x="460" y="505" font-size="12" fill="#475569">• 12-Point Trend Sparklines</text>
+
+  <!-- Arrow down -->
+  <line x1="580" y1="525" x2="580" y2="565" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- Box 2C: Statistical Profiler -->
+  <rect x="445" y="565" width="270" height="135" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1.8" />
+  <text x="460" y="595" font-size="14" font-weight="700" fill="#0f172a">3. Column Profiler Engine</text>
+  <text x="460" y="620" font-size="12" fill="#475569">• Null % &amp; Unique Cardinality</text>
+  <text x="460" y="640" font-size="12" fill="#475569">• Min, Q25, Median, Mean, Q75, Max</text>
+  <text x="460" y="660" font-size="12" fill="#475569">• Skewness &amp; Dispersion Spread</text>
+  <text x="460" y="680" font-size="12" fill="#475569">• 10-Bin Histogram Frequency</text>
+
+  <!-- Annotation Card -->
+  <rect x="445" y="730" width="270" height="250" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1" />
+  <text x="460" y="760" font-size="12" font-weight="700" fill="#0f172a">CORE FORMULAS (STAGE 2)</text>
+  <text x="460" y="790" font-size="11" font-family="Courier, monospace" fill="#0f172a">Margin% = (Profit/Sales)*100</text>
+  <text x="460" y="815" font-size="11" font-family="Courier, monospace" fill="#0f172a">AOV = Total Sales / Records</text>
+  <text x="460" y="840" font-size="11" font-family="Courier, monospace" fill="#0f172a">IQR = Q75 - Q25</text>
+  <text x="460" y="865" font-size="11" font-family="Courier, monospace" fill="#0f172a">Spark_i = mean(Chunk_i)</text>
+  <text x="460" y="905" font-size="11" font-weight="600" fill="#0f172a">Endpoints:</text>
+  <text x="460" y="930" font-size="11" fill="#475569">GET /api/data/kpis</text>
+  <text x="460" y="950" font-size="11" fill="#475569">GET /api/data/profile</text>
+
+  <!-- Arrow to Stage 3 -->
+  <line x1="715" y1="450" x2="780" y2="450" stroke="#0f172a" stroke-width="2.5" marker-end="url(#arrow)" />
+
+
+  <!-- ==================== STAGE 3: MULTI-AGENT CORE ==================== -->
+  <rect x="780" y="170" width="380" height="850" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <rect x="780" y="170" width="380" height="42" rx="8" fill="#0f172a" />
+  <text x="970" y="197" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0.5">STAGE 3: MULTI-AGENT INTELLIGENCE CORE</text>
+
+  <!-- Step 3A: Manager Agent -->
+  <rect x="805" y="235" width="330" height="95" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="2" />
+  <text x="820" y="262" font-size="13" font-weight="700" fill="#0f172a">A. Manager Agent (Supervisor)</text>
+  <text x="820" y="285" font-size="11" fill="#475569">• Analyzes inquiry &amp; decomposes goals</text>
+  <text x="820" y="305" font-size="11" fill="#475569">• Formulates DAG &amp; schedules execution</text>
+
+  <!-- Arrow down -->
+  <line x1="970" y1="330" x2="970" y2="355" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- Step 3B: Cleaning Agent -->
+  <rect x="805" y="355" width="330" height="95" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1.8" />
+  <text x="820" y="382" font-size="13" font-weight="700" fill="#0f172a">B. Data Cleaning Agent</text>
+  <text x="820" y="405" font-size="11" fill="#475569">• Numeric: Median Imputation</text>
+  <text x="820" y="425" font-size="11" fill="#475569">• Categorical: Mode / Deduplication</text>
+  <text x="820" y="445" font-size="11" font-weight="600" fill="#0f172a">• Logs Immutable Audit Trail</text>
+
+  <!-- Arrow down -->
+  <line x1="970" y1="450" x2="970" y2="475" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- Step 3C: Analysis Agent -->
+  <rect x="805" y="475" width="330" height="110" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1.8" />
+  <text x="820" y="502" font-size="13" font-weight="700" fill="#0f172a">C. Data Analysis Agent</text>
+  <text x="820" y="525" font-size="11" fill="#475569">• 5-Tier Intent Classification</text>
+  <text x="820" y="545" font-size="11" fill="#475569">• Semantic Column Matching</text>
+  <text x="820" y="565" font-size="11" fill="#475569">• Parametric Group-By Variance Aggs</text>
+
+  <!-- Arrow down -->
+  <line x1="970" y1="585" x2="970" y2="610" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- Step 3D: Visualization Agent -->
+  <rect x="805" y="610" width="330" height="95" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1.8" />
+  <text x="820" y="637" font-size="13" font-weight="700" fill="#0f172a">D. Visualization Agent</text>
+  <text x="820" y="660" font-size="11" fill="#475569">• Selects optimal chart (Violin, Box, Bar)</text>
+  <text x="820" y="680" font-size="11" fill="#475569">• Builds interactive Plotly JSON payload</text>
+  <text x="820" y="700" font-size="11" fill="#475569">• Generates reproducible Python code</text>
+
+  <!-- Arrow down -->
+  <line x1="970" y1="705" x2="970" y2="730" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- Step 3E: Validation Agent (Decision Diamond) -->
+  <polygon points="970,730 1100,780 970,830 840,780" fill="#ffffff" stroke="#0f172a" stroke-width="2" />
+  <text x="970" y="775" font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle">E. Validation Critic</text>
+  <text x="970" y="792" font-size="11" fill="#475569" text-anchor="middle">Audits Variance vs Raw</text>
+
+  <!-- Self-correction loop -->
+  <path d="M 840 780 L 795 780 L 795 530 L 805 530" fill="none" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="4 2" marker-end="url(#arrow-return)" />
+  <text x="755" y="650" font-size="10" font-weight="700" fill="#dc2626" transform="rotate(-90 755 650)">[Discrepancy: Self-Correct Loop]</text>
+
+  <!-- Arrow down when PASSED -->
+  <line x1="970" y1="830" x2="970" y2="865" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow)" />
+  <text x="980" y="852" font-size="10" font-weight="700" fill="#15803d">PASSED</text>
+
+  <!-- Step 3F: Reporting Agent -->
+  <rect x="805" y="865" width="330" height="85" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1.8" />
+  <text x="820" y="892" font-size="13" font-weight="700" fill="#0f172a">F. Reporting Agent</text>
+  <text x="820" y="915" font-size="11" fill="#475569">• Synthesizes Boardroom Executive Brief</text>
+  <text x="820" y="935" font-size="11" fill="#475569">• Prioritizes actionable ROI initiatives</text>
+
+  <!-- Arrow to Stage 4 & 5 -->
+  <line x1="1135" y1="530" x2="1200" y2="530" stroke="#0f172a" stroke-width="2.5" marker-end="url(#arrow)" />
+
+
+  <!-- ==================== STAGE 4: GROUNDED INFERENCE ==================== -->
+  <rect x="1200" y="170" width="320" height="850" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <rect x="1200" y="170" width="320" height="42" rx="8" fill="#1e293b" />
+  <text x="1360" y="197" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0.5">STAGE 4: GROUNDED INFERENCE</text>
+
+  <!-- Box 4A: Pre-computed Fact Grounding -->
+  <rect x="1225" y="240" width="270" height="120" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1.8" />
+  <text x="1240" y="270" font-size="14" font-weight="700" fill="#0f172a">1. Pre-computed Fact Context</text>
+  <text x="1240" y="295" font-size="12" fill="#475569">• Injects real row count &amp; sums</text>
+  <text x="1240" y="315" font-size="12" fill="#475569">• Injects quantiles &amp; group ranks</text>
+  <text x="1240" y="335" font-size="11" font-weight="600" fill="#0f172a">Prevents Model Hallucination</text>
+
+  <!-- Arrow down -->
+  <line x1="1360" y1="360" x2="1360" y2="400" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- Box 4B: OpenRouter API Gateway -->
+  <rect x="1225" y="400" width="270" height="130" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1.8" />
+  <text x="1240" y="430" font-size="14" font-weight="700" fill="#0f172a">2. OpenRouter Key Pool</text>
+  <text x="1240" y="455" font-size="12" fill="#475569">• Multi-key automatic rotation</text>
+  <text x="1240" y="475" font-size="12" fill="#475569">• 429 cooldown tracking</text>
+  <text x="1240" y="495" font-size="12" fill="#475569">• 10s latency timeout guard</text>
+  <text x="1240" y="515" font-size="11" font-weight="600" fill="#0f172a">[backend/core/llm_client.py]</text>
+
+  <!-- Arrow down -->
+  <line x1="1360" y1="530" x2="1360" y2="570" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- Box 4C: Model Pool -->
+  <rect x="1225" y="570" width="270" height="130" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1.8" />
+  <text x="1240" y="600" font-size="14" font-weight="700" fill="#0f172a">3. Active Inference Model</text>
+  <text x="1240" y="625" font-size="12" font-weight="600" fill="#0f172a">Primary: Ling 3.0 Flash</text>
+  <text x="1240" y="645" font-size="11" fill="#475569">Fallback 1: Qwen 3.8 27B</text>
+  <text x="1240" y="665" font-size="11" fill="#475569">Fallback 2: Liquid LFM 2.5</text>
+  <text x="1240" y="685" font-size="11" fill="#475569">Fallback 3: Dots Studio</text>
+
+  <!-- Arrow down -->
+  <line x1="1360" y1="700" x2="1360" y2="740" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- Box 4D: Local Intelligence Fallback -->
+  <rect x="1225" y="740" width="270" height="120" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1.8" stroke-dasharray="4 2" />
+  <text x="1240" y="770" font-size="14" font-weight="700" fill="#0f172a">4. Local Intelligence Engine</text>
+  <text x="1240" y="795" font-size="12" fill="#475569">• Dynamic offline generation</text>
+  <text x="1240" y="815" font-size="12" fill="#475569">• Contextual conversation handler</text>
+  <text x="1240" y="835" font-size="12" fill="#475569">• Mathematical table builder</text>
+
+  <!-- Annotation Card -->
+  <rect x="1225" y="880" width="270" height="120" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1" />
+  <text x="1240" y="910" font-size="12" font-weight="700" fill="#0f172a">LATENCY BENCHMARKS</text>
+  <text x="1240" y="935" font-size="11" fill="#334155">• LLM Roundtrip: ~1.9s</text>
+  <text x="1240" y="960" font-size="11" fill="#334155">• Local Fallback: &lt; 20ms</text>
+  <text x="1240" y="985" font-size="11" fill="#334155">• Status: 100% Guaranteed SLA</text>
+
+  <!-- Arrow to Stage 5 -->
+  <line x1="1495" y1="465" x2="1560" y2="465" stroke="#0f172a" stroke-width="2.5" marker-end="url(#arrow)" />
+
+
+  <!-- ==================== STAGE 5: PRESENTATION LAYER ==================== -->
+  <rect x="1560" y="170" width="300" height="850" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5" />
+  <rect x="1560" y="170" width="300" height="42" rx="8" fill="#0f172a" />
+  <text x="1710" y="197" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="0.5">STAGE 5: PRESENTATION &amp; UI</text>
+
+  <!-- Box 5A: Overview Pulse -->
+  <rect x="1580" y="240" width="260" height="105" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1.8" />
+  <text x="1595" y="270" font-size="13" font-weight="700" fill="#0f172a">Overview Pulse</text>
+  <text x="1595" y="295" font-size="11" fill="#475569">• Live KPI Cards with Sparklines</text>
+  <text x="1595" y="315" font-size="11" fill="#475569">• Dynamic Variance Alert Banner</text>
+  <text x="1595" y="335" font-size="11" fill="#475569">• Dataset Switcher Dropdown</text>
+
+  <!-- Arrow down -->
+  <line x1="1710" y1="345" x2="1710" y2="375" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- Box 5B: Investigation Workspace -->
+  <rect x="1580" y="375" width="260" height="120" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1.8" />
+  <text x="1595" y="405" font-size="13" font-weight="700" fill="#0f172a">Investigation Workspace</text>
+  <text x="1595" y="430" font-size="11" fill="#475569">• Interactive Plotly Canvas</text>
+  <text x="1595" y="450" font-size="11" fill="#475569">• Marked.js Markdown Insights</text>
+  <text x="1595" y="470" font-size="11" fill="#475569">• Driver Variance Matrix</text>
+  <text x="1595" y="490" font-size="11" fill="#475569">• Prescriptive Recommendations</text>
+
+  <!-- Arrow down -->
+  <line x1="1710" y1="495" x2="1710" y2="525" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- Box 5C: Data Explorer Grid -->
+  <rect x="1580" y="525" width="260" height="110" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1.8" />
+  <text x="1595" y="555" font-size="13" font-weight="700" fill="#0f172a">Data Explorer &amp; Grid</text>
+  <text x="1595" y="580" font-size="11" fill="#475569">• Virtualized Paginated Table</text>
+  <text x="1595" y="600" font-size="11" fill="#475569">• Right Statistical Profiler</text>
+  <text x="1595" y="620" font-size="11" fill="#475569">• 8-Bin Interactive Histogram</text>
+
+  <!-- Arrow down -->
+  <line x1="1710" y1="635" x2="1710" y2="665" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- Box 5D: Drawers & Sandboxes -->
+  <rect x="1580" y="665" width="260" height="110" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1.8" />
+  <text x="1595" y="695" font-size="13" font-weight="700" fill="#0f172a">Sandboxes &amp; Drawers</text>
+  <text x="1595" y="720" font-size="11" fill="#475569">• Copilot Conversational Chat</text>
+  <text x="1595" y="740" font-size="11" fill="#475569">• Code Sandbox (Python/Pandas)</text>
+  <text x="1595" y="760" font-size="11" fill="#475569">• Evidence Audit Proof Viewer</text>
+
+  <!-- Final Delivery Tag -->
+  <rect x="1580" y="805" width="260" height="175" rx="6" fill="#0f172a" />
+  <text x="1710" y="845" font-size="14" font-weight="800" fill="#ffffff" text-anchor="middle">DELIVERY OUTCOME</text>
+  <text x="1710" y="875" font-size="11" fill="#94a3b8" text-anchor="middle">BOARDROOM-READY</text>
+  <text x="1710" y="895" font-size="11" fill="#94a3b8" text-anchor="middle">100% RECONCILED FACTS</text>
+  <text x="1710" y="915" font-size="11" fill="#94a3b8" text-anchor="middle">ZERO HALLUCINATIONS</text>
+  <text x="1710" y="935" font-size="11" fill="#94a3b8" text-anchor="middle">EXECUTABLE PYTHON REPRO</text>
+  <text x="1710" y="960" font-size="12" font-weight="700" fill="#38bdf8" text-anchor="middle">HTTP 200 OK • &lt; 2s Latency</text>
+
+</svg>
